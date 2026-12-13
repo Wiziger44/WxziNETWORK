@@ -1,0 +1,49 @@
+name: "WxziNetwork"
+version: "1.0.0"
+main: "de.wxzinetwork.WxziNetwork"
+api-version: "26.1"
+description: "Discord, Lobby, RTP, RTPQ, TPA, Settings und Combat"
+softdepend: ["LuckPerms", "ViaVersion", "ViaBackwards"]
+
+commands:
+  setdiscord:
+    description: "Setzt den Discord-Link"
+    usage: "/setdiscord <link>"
+    permission: "wxzinetwork.admin"
+  discord:
+    description: "Zeigt den Discord-Link"
+    usage: "/discord"
+    aliases: ["dc"]
+  setlobby:
+    description: "Setzt die Lobby auf deine Position"
+    usage: "/setlobby"
+    permission: "wxzinetwork.admin"
+  lobby:
+    description: "Teleportiert dich zur Lobby"
+    usage: "/lobby"
+  rtp:
+    description: "Oeffnet das RTP-Menue"
+    usage: "/rtp"
+  rtpq:
+    description: "Random Teleport mit einem anderen Spieler"
+    usage: "/rtpq"
+  tpa:
+    description: "Teleportanfrage senden"
+    usage: "/tpa <Spieler>"
+  tpahere:
+    description: "Spieler zu dir teleportieren"
+    usage: "/tpahere <Spieler>"
+  tpaccept:
+    description: "Teleportanfrage annehmen"
+    usage: "/tpaccept"
+  tpadeny:
+    description: "Teleportanfrage ablehnen"
+    usage: "/tpadeny"
+  settings:
+    description: "Einstellungen oeffnen"
+    usage: "/settings"
+
+permissions:
+  wxzinetwork.admin:
+    description: "Zugriff auf /setdiscord und /setlobby"
+    default: op

@@ -1,0 +1,13 @@
+# Wird per /setdiscord gesetzt
+discord: ""
+
+combat:
+  duration-seconds: 20
+  # true = auch Treffer durch Mobs setzen dich in den Combat
+  include-mobs: false
+  # true = Spieler stirbt, wenn er im Combat den Server verlaesst
+  kill-on-logout: true
+
+rtp:
+  radius: 5000
+  min-radius: 200
